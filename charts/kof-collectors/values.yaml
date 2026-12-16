@@ -157,6 +157,10 @@ opentelemetry-kube-stack:
             disablePrometheusAnnotations: true
             enableMetrics: true
         enabled: true
+        # operator 0.153.0 removed the operator.targetallocator.mtls feature gate;
+        # mTLS between the target allocator and the collectors is now set per resource.
+        mtls:
+          enabled: true
         image: ghcr.io/open-telemetry/opentelemetry-operator/target-allocator:v0.165.0
         prometheusCR:
           enabled: true

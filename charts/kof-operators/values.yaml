@@ -12,7 +12,6 @@ opentelemetry-operator:
     extraArgs:
       - "--enable-go-instrumentation=true"
     featureGatesMap:
-      operator.targetallocator.mtls: true
       operator.targetallocator.fallbackstrategy: true
   clusterRole:
     create: true
