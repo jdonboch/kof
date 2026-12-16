@@ -157,7 +157,7 @@ opentelemetry-kube-stack:
             disablePrometheusAnnotations: true
             enableMetrics: true
         enabled: true
-        image: ghcr.io/open-telemetry/opentelemetry-operator/target-allocator:v0.143.0
+        image: ghcr.io/open-telemetry/opentelemetry-operator/target-allocator:v0.165.0
         prometheusCR:
           enabled: true
           podMonitorSelector: {}
